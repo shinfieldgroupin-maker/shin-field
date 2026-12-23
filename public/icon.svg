@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SHINFIELD">
+  <rect width="512" height="512" rx="96" fill="#2E7D32"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" fill="#FFFFFF" fill-opacity="0.1"/>
+  <path d="M168 118h176c22 0 40 18 40 40v196c0 22-18 40-40 40H168c-22 0-40-18-40-40V158c0-22 18-40 40-40z" fill="#FFFFFF"/>
+  <rect x="164" y="158" width="184" height="84" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="10"/>
+  <path d="M268 176l-28 42h24l-14 34 34-44h-24l18-32z" fill="#2E7D32" transform="translate(0, -14)"/>
+  <circle cx="192" cy="296" r="16" fill="#A5D6A7"/>
+  <circle cx="256" cy="296" r="16" fill="#2E7D32"/>
+  <circle cx="320" cy="296" r="16" fill="#A5D6A7"/>
+  <rect x="176" y="338" width="160" height="20" rx="10" fill="#A5D6A7"/>
+</svg>

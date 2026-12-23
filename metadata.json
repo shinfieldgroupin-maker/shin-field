@@ -1,0 +1,6 @@
+{
+  "name": "SHINFIELD Street Light Meter Management",
+  "description": "Field survey, installation, and replacement management for municipal street light electricity meters with GPS capture, photo proof, offline sync, and bilingual reports.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
